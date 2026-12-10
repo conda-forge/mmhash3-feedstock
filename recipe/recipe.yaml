@@ -23,11 +23,11 @@ requirements:
     - ${{ stdlib("c") }}
     - ${{ compiler('cxx') }}
   host:
-    - python ${{ python_min }}.*
+    - python
     - pip
     - setuptools
   run:
-    - python >=${{ python_min }}
+    - python
 
 tests:
   - python:
